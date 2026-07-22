@@ -2,6 +2,10 @@
 
 A responsive gallery website built using HTML and CSS.
 
+## Preview
+
+![Gallery Preview](images/preview.png)
+
 ## Features
 
 - Responsive Design
@@ -15,6 +19,6 @@ A responsive gallery website built using HTML and CSS.
 - HTML5
 - CSS3
 
-## Preview
+## Live Demo
 
-![Gallery Preview](images/preview.png)
+[View Live Website](https://minervaa969.github.io/minerva-gallery/)
