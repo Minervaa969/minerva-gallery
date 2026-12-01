@@ -21,4 +21,4 @@ A responsive gallery website built using HTML and CSS.
 
 ## Live Demo
 
-[View Live Website](https://minervaa969.github.io/minerva-gallery/)
+[View Live Website](https://rflihaikal.github.io/minerva-gallery/)
